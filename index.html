@@ -13,136 +13,136 @@
 <body class="bg-slate-50 p-4 font-sans text-slate-900 leading-normal">
 
     <div class="max-w-5xl mx-auto">
-        <!-- Encabezado Principal -->
+        <!-- Encabezado principal -->
         <header class="bg-white rounded-2xl p-8 shadow-sm border border-slate-200 mb-8 flex flex-col md:flex-row justify-between items-center gap-6">
             <div>
-                <h1 class="text-3xl font-extrabold tracking-tight">Reporte de Experiencia Trados Cloud</h1>
+                <h1 class="text-3xl font-extrabold tracking-tight">Informe de experiencia Trados Cloud</h1>
                 <p class="text-slate-500 mt-2 flex items-center gap-2 font-medium">
-                    Análisis profundo de 40 testimonios de alumnos | Febrero 2026
+                    Análisis profundo de 38 testimonios de alumnos | Febrero 2026
                 </p>
             </div>
             <div class="flex gap-2 bg-slate-100 p-1.5 rounded-2xl border border-slate-200">
-                <button onclick="switchTab('insights')" id="btn-insights" class="tab-button active px-6 py-2.5 rounded-xl text-sm font-bold transition-all uppercase">
-                    Análisis Detallado
+                <button onclick="switchTab('insights')" id="btn-insights" class="tab-button active px-6 py-2.5 rounded-xl text-sm font-bold transition-all uppercase text-xs">
+                    Análisis detallado
                 </button>
-                <button onclick="switchTab('learning')" id="btn-learning" class="tab-button px-6 py-2.5 rounded-xl text-sm font-bold transition-all uppercase text-slate-500">
-                    Estrategia de Aprendizaje
+                <button onclick="switchTab('learning')" id="btn-learning" class="tab-button px-6 py-2.5 rounded-xl text-sm font-bold transition-all uppercase text-slate-500 text-xs">
+                    Estrategia de aprendizaje
+                </button>
+                <button onclick="switchTab('tips')" id="btn-tips" class="tab-button px-6 py-2.5 rounded-xl text-sm font-bold transition-all uppercase text-slate-500 text-xs">
+                    Dificultades clave
                 </button>
             </div>
         </header>
 
         <!-- TAB 1: ANÁLISIS DETALLADO -->
         <div id="insights" class="tab-content active animate-in fade-in duration-500">
-            
-            <!-- Resumen de Sentimiento y Métricas -->
+            <!-- Resumen de sentimiento y métricas -->
             <section class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-10">
                 <div class="bg-gradient-to-br from-blue-600 to-blue-700 p-6 rounded-2xl text-white shadow-lg">
-                    <p class="text-blue-100 text-xs font-bold uppercase tracking-wider">Satisfacción General</p>
+                    <p class="text-blue-100 text-xs font-bold uppercase tracking-wider">Satisfacción general</p>
                     <p class="text-4xl font-black mt-2">82%</p>
-                    <p class="text-blue-100 text-[10px] mt-2 italic">Basado en percepción de usabilidad vs. Studio</p>
+                    <p class="text-blue-100 text-[10px] mt-2 italic text-pretty">Basado en percepción de usabilidad frente a Studio</p>
                 </div>
                 <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
-                    <p class="text-slate-400 text-xs font-bold uppercase tracking-wider">Concepto Más Citado</p>
-                    <p class="text-2xl font-bold mt-2 text-slate-800">"Trabajo en la Nube"</p>
-                    <p class="text-slate-500 text-[10px] mt-1 italic italic">Presente en el 95% de las respuestas</p>
+                    <p class="text-slate-400 text-xs font-bold uppercase tracking-wider">Concepto más citado</p>
+                    <p class="text-2xl font-bold mt-2 text-slate-800">Trabajo en la nube</p>
+                    <p class="text-slate-500 text-[10px] mt-1 italic">Presente en el 95% de las respuestas</p>
                 </div>
                 <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
-                    <p class="text-slate-400 text-xs font-bold uppercase tracking-wider">Mayor Reto Técnico</p>
-                    <p class="text-2xl font-bold mt-2 text-red-500">Atajos de Teclado</p>
-                    <p class="text-slate-500 text-[10px] mt-1 italic italic">Causa principal de pérdida de velocidad</p>
+                    <p class="text-slate-400 text-xs font-bold uppercase tracking-wider">Mayor reto técnico</p>
+                    <p class="text-2xl font-bold mt-2 text-red-500">Atajos de teclado</p>
+                    <p class="text-slate-500 text-[10px] mt-1 italic">Causa principal de pérdida de velocidad</p>
                 </div>
             </section>
 
             <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 mb-12">
-                <!-- Fortalezas Extendidas -->
+                <!-- Fortalezas -->
                 <div class="space-y-6">
                     <h2 class="text-2xl font-black flex items-center gap-3 mb-6">
-                        <span class="bg-green-500 w-3 h-8 rounded-full inline-block shadow-sm"></span> Fortalezas Identificadas
+                        <span class="bg-green-500 w-3 h-8 rounded-full inline-block shadow-sm"></span> Fortalezas identificadas
                     </h2>
                     
-                    <div class="bg-white p-5 rounded-2xl border border-slate-200 border-l-4 border-l-green-500 shadow-sm transition-hover hover:shadow-md">
+                    <div class="bg-white p-5 rounded-2xl border border-slate-200 border-l-4 border-l-green-500 shadow-sm transition-all hover:shadow-md">
                         <div class="flex justify-between items-center mb-1">
                             <h3 class="font-bold text-slate-900">Independencia de Mac</h3>
-                            <span class="text-[9px] bg-purple-100 text-purple-600 px-2 py-1 rounded font-bold uppercase">Hardware</span>
+                            <span class="text-[9px] bg-purple-100 text-purple-600 px-2 py-1 rounded font-bold uppercase tracking-tighter">Hardware</span>
                         </div>
-                        <p class="text-sm text-slate-600 leading-relaxed italic">Factor crítico: eliminación definitiva de máquinas virtuales (Parallels/Bootcamp).</p>
+                        <p class="text-sm text-slate-600 leading-relaxed italic">Factor crítico: eliminación definitiva de máquinas virtuales como Parallels o Bootcamp.</p>
                     </div>
 
-                    <div class="bg-white p-5 rounded-2xl border border-slate-200 border-l-4 border-l-green-500 shadow-sm">
+                    <div class="bg-white p-5 rounded-2xl border border-slate-200 border-l-4 border-l-green-500 shadow-sm transition-all hover:shadow-md">
                         <div class="flex justify-between items-center mb-1">
-                            <h3 class="font-bold text-slate-900">Centralización de Recursos</h3>
-                            <span class="text-[9px] bg-blue-100 text-blue-600 px-2 py-1 rounded font-bold uppercase">Recursos</span>
+                            <h3 class="font-bold text-slate-900">Estética y limpieza</h3>
+                            <span class="text-[9px] bg-emerald-100 text-emerald-600 px-2 py-1 rounded font-bold uppercase tracking-tighter">Interfaz</span>
                         </div>
-                        <p class="text-sm text-slate-600 leading-relaxed italic">Valoran que las Memorias (TM) y Glosarios (TB) estén listos sin mover archivos físicos.</p>
+                        <p class="text-sm text-slate-600 leading-relaxed italic">Interfaz más despejada, moderna e intuitiva que la versión de escritorio.</p>
                     </div>
 
-                    <div class="bg-white p-5 rounded-2xl border border-slate-200 border-l-4 border-l-green-500 shadow-sm">
+                    <div class="bg-white p-5 rounded-2xl border border-slate-200 border-l-4 border-l-green-500 shadow-sm transition-all hover:shadow-md">
                         <div class="flex justify-between items-center mb-1">
-                            <h3 class="font-bold text-slate-900">Herramientas de Navegación</h3>
-                            <span class="text-[9px] bg-indigo-100 text-indigo-600 px-2 py-1 rounded font-bold uppercase">Editor</span>
+                            <h3 class="font-bold text-slate-900">Centralización de recursos</h3>
+                            <span class="text-[9px] bg-blue-100 text-blue-600 px-2 py-1 rounded font-bold uppercase tracking-tighter">Recursos</span>
                         </div>
-                        <p class="text-sm text-slate-600 leading-relaxed italic">La función de búsqueda interna se percibe como más rápida y moderna que en Studio.</p>
+                        <p class="text-sm text-slate-600 leading-relaxed italic">Valoran que las memorias de traducción y glosarios estén disponibles sin mover archivos físicos.</p>
                     </div>
 
-                    <div class="bg-white p-5 rounded-2xl border border-slate-200 border-l-4 border-l-green-500 shadow-sm">
+                    <div class="bg-white p-5 rounded-2xl border border-slate-200 border-l-4 border-l-green-500 shadow-sm transition-all hover:shadow-md">
                         <div class="flex justify-between items-center mb-1">
-                            <h3 class="font-bold text-slate-900">Estética y Limpieza</h3>
-                            <span class="text-[9px] bg-yellow-100 text-yellow-600 px-2 py-1 rounded font-bold uppercase">Diseño</span>
+                            <h3 class="font-bold text-slate-900">Herramientas de navegación</h3>
+                            <span class="text-[9px] bg-indigo-100 text-indigo-600 px-2 py-1 rounded font-bold uppercase tracking-tighter">Editor</span>
                         </div>
-                        <p class="text-sm text-slate-600 leading-relaxed italic">Interfaz despejada que reduce drásticamente la fatiga visual reportada.</p>
+                        <p class="text-sm text-slate-600 leading-relaxed italic">La función de búsqueda interna se percibe como más rápida y moderna que en la versión de escritorio.</p>
                     </div>
                 </div>
 
-                <!-- Debilidades Extendidas -->
+                <!-- Debilidades -->
                 <div class="space-y-6">
                     <h2 class="text-2xl font-black flex items-center gap-3 mb-6">
-                        <span class="bg-red-500 w-3 h-8 rounded-full inline-block shadow-sm"></span> Debilidades y Fricción
+                        <span class="bg-red-500 w-3 h-8 rounded-full inline-block shadow-sm"></span> Debilidades y fricción
                     </h2>
 
                     <div class="bg-white p-5 rounded-2xl border border-slate-200 border-l-4 border-l-red-500 shadow-sm">
                         <div class="flex justify-between items-start mb-1">
-                            <h3 class="font-bold text-slate-900">Miedo a la Pérdida de Datos</h3>
-                            <span class="text-[9px] bg-red-100 text-red-600 px-2 py-1 rounded font-bold uppercase">Crítico</span>
+                            <h3 class="font-bold text-slate-900">Miedo a la pérdida de datos</h3>
+                            <span class="text-[9px] bg-red-100 text-red-600 px-2 py-1 rounded font-bold uppercase tracking-tighter">Crítico</span>
                         </div>
-                        <p class="text-sm text-slate-600 leading-relaxed italic italic">Ansiedad recurrente sobre la efectividad del autoguardado ante caídas de red.</p>
+                        <p class="text-sm text-slate-600 leading-relaxed italic">Ansiedad recurrente sobre la efectividad del autoguardado ante posibles caídas de red.</p>
+                    </div>
+
+                    <div class="bg-white p-5 rounded-2xl border border-slate-200 border-l-4 border-l-red-500 shadow-sm">
+                        <div class="flex justify-between items-start mb-1">
+                            <h3 class="font-bold text-slate-900">Panel de proyectos caótico</h3>
+                            <span class="text-[9px] bg-red-100 text-red-600 px-2 py-1 rounded font-bold uppercase tracking-tighter">Visual</span>
+                        </div>
+                        <p class="text-sm text-slate-600 leading-relaxed italic">Dificultad para localizar proyectos propios entre la lista global del equipo.</p>
                     </div>
 
                     <div class="bg-white p-5 rounded-2xl border border-slate-200 border-l-4 border-l-orange-400 shadow-sm">
                         <div class="flex justify-between items-start mb-1">
-                            <h3 class="font-bold text-slate-900">Atajos de Teclado Inconsistentes</h3>
-                            <span class="text-[9px] bg-orange-100 text-orange-600 px-2 py-1 rounded font-bold uppercase">Alto</span>
+                            <h3 class="font-bold text-slate-900">Atajos de teclado inconsistentes</h3>
+                            <span class="text-[9px] bg-orange-100 text-orange-600 px-2 py-1 rounded font-bold uppercase tracking-tighter">Alto</span>
                         </div>
-                        <p class="text-sm text-slate-600 leading-relaxed italic italic">Frustración por interferencias entre comandos del navegador y comandos de Trados.</p>
+                        <p class="text-sm text-slate-600 leading-relaxed italic">Frustración por interferencias entre comandos del navegador y los propios de la herramienta.</p>
                     </div>
 
                     <div class="bg-white p-5 rounded-2xl border border-slate-200 border-l-4 border-l-slate-400 shadow-sm">
                         <div class="flex justify-between items-start mb-1">
-                            <h3 class="font-bold text-slate-900">Gestión de Tareas (Workflow)</h3>
-                            <span class="text-[9px] bg-slate-100 text-slate-600 px-2 py-1 rounded font-bold uppercase">Medio</span>
+                            <h3 class="font-bold text-slate-900">Gestión de tareas</h3>
+                            <span class="text-[9px] bg-slate-100 text-slate-600 px-2 py-1 rounded font-bold uppercase tracking-tighter">Medio</span>
                         </div>
-                        <p class="text-sm text-slate-600 leading-relaxed italic italic">Confusión sobre el sistema de "Aceptar" y "Finalizar" tareas para avanzar.</p>
-                    </div>
-
-                    <div class="bg-white p-5 rounded-2xl border border-slate-200 border-l-4 border-l-blue-400 shadow-sm">
-                        <div class="flex justify-between items-start mb-1">
-                            <h3 class="font-bold text-slate-900">Panel de Proyectos Caótico</h3>
-                            <span class="text-[9px] bg-blue-50 text-blue-600 px-2 py-1 rounded font-bold uppercase">Organización</span>
-                        </div>
-                        <p class="text-sm text-slate-600 leading-relaxed italic italic">Dificultad para filtrar proyectos propios entre la lista de toda la clase.</p>
+                        <p class="text-sm text-slate-600 leading-relaxed italic">Confusión puntual sobre el sistema de aceptar y finalizar tareas para avanzar en el flujo.</p>
                     </div>
                 </div>
             </div>
 
-            <!-- Sección de Citas Directas -->
+            <!-- Citas -->
             <section class="bg-slate-900 rounded-3xl p-8 text-white relative overflow-hidden mb-8 shadow-xl">
                 <h2 class="text-2xl font-bold mb-6 flex items-center gap-2">
                     <span class="text-blue-400 text-3xl">"</span> Voces de los alumnos...
                 </h2>
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-8 italic text-blue-100/80 text-sm">
-                    <p class="border-l-2 border-blue-500 pl-4 leading-relaxed italic font-light">"Me ha encantado tener una herramienta de navegación que permite buscar palabras sin hacerlo manualmente."</p>
-                    <p class="border-l-2 border-blue-500 pl-4 leading-relaxed italic font-light">"Al tener un Mac y no poder descargarme la aplicación de escritorio, ahora es mucho más cómodo poder trabajar en cualquier momento."</p>
-                    <p class="border-l-2 border-blue-500 pl-4 leading-relaxed italic font-light">"Me genera dudas la pestaña de inicio, hay elementos que no parecen funcionar correctamente."</p>
-                    <p class="border-l-2 border-blue-500 pl-4 leading-relaxed italic font-light">"El mayor reto es lo diferente que es visualmente a la versión de escritorio, aunque la herramienta 'Segment' lo hace todo más fácil."</p>
+                    <p class="border-l-2 border-blue-500 pl-4 leading-relaxed font-light italic">"Me ha encantado tener una herramienta de navegación que permite buscar palabras sin hacerlo manualmente".</p>
+                    <p class="border-l-2 border-blue-500 pl-4 leading-relaxed font-light italic">"Al tener un Mac y no poder descargarme la aplicación de escritorio, ahora es mucho más cómodo poder trabajar en cualquier momento".</p>
                 </div>
             </section>
         </div>
@@ -152,99 +152,129 @@
             <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
                 <div class="lg:col-span-2 space-y-6">
                     <div class="bg-white rounded-2xl p-8 border border-slate-200 shadow-sm">
-                        <h3 class="text-2xl font-black mb-8 text-blue-800">Hoja de Ruta de Aprendizaje</h3>
+                        <h3 class="text-2xl font-black mb-8 text-blue-800 text-center md:text-left">Hoja de ruta de aprendizaje</h3>
                         
-                        <!-- Paso 1 -->
-                        <div class="flex gap-6 mb-10">
-                            <div class="w-10 h-10 bg-blue-600 text-white rounded-full flex items-center justify-center font-bold shrink-0 shadow-lg shadow-blue-200">1</div>
-                            <div>
-                                <h4 class="font-bold text-lg text-slate-900">Adaptación Sensorial: Atajos y Navegador</h4>
-                                <p class="text-xs text-slate-500 mt-1 uppercase font-bold tracking-widest italic italic">"Deja de pelear con tu navegador"</p>
-                                <div class="text-sm text-slate-600 mt-3 bg-slate-50 p-4 rounded-xl border-l-4 border-blue-400 leading-relaxed italic">
-                                    Identifica qué comandos intercepta Chrome (ej. Ctrl+F). Prioriza el panel de búsqueda interno de Trados. Confía en el autoguardado dinámico: olvida el hábito de Ctrl+S.
+                        <div class="space-y-10">
+                            <div class="flex gap-6">
+                                <div class="w-10 h-10 bg-blue-600 text-white rounded-full flex items-center justify-center font-bold shrink-0 shadow-lg">1</div>
+                                <div>
+                                    <h4 class="font-bold text-lg text-slate-900">Adaptación sensorial</h4>
+                                    <p class="text-sm text-slate-600 mt-2 bg-blue-50 p-4 rounded-xl border-l-4 border-blue-400">
+                                        <strong>Foco:</strong> diferenciar atajos de sistema frente a navegador. Usar el panel de búsqueda interno en lugar de Ctrl+F.
+                                    </p>
                                 </div>
                             </div>
-                        </div>
-
-                        <!-- Paso 2 -->
-                        <div class="flex gap-6 mb-10">
-                            <div class="w-10 h-10 bg-blue-600 text-white rounded-full flex items-center justify-center font-bold shrink-0 shadow-lg shadow-blue-200">2</div>
-                            <div>
-                                <h4 class="font-bold text-lg text-slate-900">Seguridad Técnica: El Mito de la Pérdida de Datos</h4>
-                                <p class="text-xs text-slate-500 mt-1 uppercase font-bold tracking-widest italic italic">"Segmento confirmado, segmento seguro"</p>
-                                <div class="text-sm text-slate-600 mt-3 bg-slate-50 p-4 rounded-xl border-l-4 border-blue-400 leading-relaxed italic">
-                                    Cada 'Check' verde sube el dato a la nube instantáneamente. Si el internet cae, solo el segmento activo está en riesgo. Usa el historial de versiones si necesitas recuperar pasos anteriores.
+                            <div class="flex gap-6">
+                                <div class="w-10 h-10 bg-blue-600 text-white rounded-full flex items-center justify-center font-bold shrink-0 shadow-lg">2</div>
+                                <div>
+                                    <h4 class="font-bold text-lg text-slate-900">Seguridad en la nube</h4>
+                                    <p class="text-sm text-slate-600 mt-2 bg-blue-50 p-4 rounded-xl border-l-4 border-blue-400">
+                                        <strong>Foco:</strong> entender que cada confirmación de segmento (check) es un guardado permanente en el servidor.
+                                    </p>
                                 </div>
                             </div>
-                        </div>
-
-                        <!-- Paso 3 -->
-                        <div class="flex gap-6">
-                            <div class="w-10 h-10 bg-blue-600 text-white rounded-full flex items-center justify-center font-bold shrink-0 shadow-lg shadow-blue-200">3</div>
-                            <div>
-                                <h4 class="font-bold text-lg text-slate-900">Agilidad Operativa: El Menú Superior</h4>
-                                <p class="text-xs text-slate-500 mt-1 uppercase font-bold tracking-widest italic italic">"Más allá del clic derecho"</p>
-                                <div class="text-sm text-slate-600 mt-3 bg-slate-50 p-4 rounded-xl border-l-4 border-blue-400 leading-relaxed italic">
-                                    Explora la pestaña superior 'Segment'. Domina las funciones de unir y dividir desde la barra de herramientas. Familiarízate con el flujo de 'Aceptar' para desbloquear tu flujo de trabajo profesional.
+                            <div class="flex gap-6">
+                                <div class="w-10 h-10 bg-blue-600 text-white rounded-full flex items-center justify-center font-bold shrink-0 shadow-lg">3</div>
+                                <div>
+                                    <h4 class="font-bold text-lg text-slate-900">Agilidad en el editor</h4>
+                                    <p class="text-sm text-slate-600 mt-2 bg-blue-50 p-4 rounded-xl border-l-4 border-blue-400">
+                                        <strong>Foco:</strong> abandonar el uso del clic derecho. Dominar la pestaña "Segment" de la barra superior para unir y dividir.
+                                    </p>
                                 </div>
                             </div>
                         </div>
                     </div>
                 </div>
-
-                <!-- Barra Lateral de Estrategia -->
                 <div class="space-y-6">
-                    <div class="bg-blue-700 rounded-3xl p-8 text-white shadow-xl shadow-blue-200 relative overflow-hidden">
-                        <div class="relative z-10">
-                            <h3 class="font-black text-xl mb-4">Mentalidad Cloud</h3>
-                            <p class="text-sm leading-relaxed opacity-90 font-medium">
-                                "Para dominar esta herramienta, el alumno debe transitar del concepto de archivo estático al de flujo dinámico."
-                            </p>
-                            <hr class="my-6 border-white/20">
-                            <p class="text-xs opacity-80 leading-relaxed italic italic">
-                                El aprendizaje no es solo técnico; es un cambio en la forma de entender la propiedad y la ubicación de la información en traducción profesional.
-                            </p>
-                        </div>
-                    </div>
-                    
-                    <div class="bg-white rounded-3xl p-8 border border-slate-200 shadow-sm text-center">
-                        <h4 class="text-[10px] font-black text-slate-400 uppercase tracking-[0.2em] mb-4">Meta Final</h4>
-                        <div class="text-4xl font-black text-slate-800 italic">AUTONOMÍA</div>
-                        <p class="text-xs text-slate-500 mt-4 font-medium italic">Menos soporte técnico, más traducción de calidad.</p>
+                    <div class="bg-blue-700 rounded-3xl p-8 text-white shadow-xl">
+                        <h3 class="font-black text-xl mb-4 italic">El cambio de paradigma</h3>
+                        <p class="text-sm opacity-90 leading-relaxed font-light text-pretty">
+                            De gestionar archivos estáticos a gestionar flujos dinámicos de datos. El traductor ya no envía documentos, gestiona permisos y accesos.
+                        </p>
                     </div>
                 </div>
             </div>
         </div>
 
-        <footer class="mt-12 pt-8 border-t border-slate-200 flex flex-col md:flex-row justify-between items-center text-slate-400 text-[10px] uppercase tracking-widest gap-4">
-            <span>Análisis de Resultados Trados Cloud Team</span>
-            <div class="flex gap-6">
-                <span>N=40 Estudiantes</span>
-                <span> Salamanca, Febrero 2026</span>
+        <!-- TAB 3: DIFICULTADES Y CONSEJOS -->
+        <div id="tips" class="tab-content animate-in slide-in-from-right duration-300">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-10">
+                <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm">
+                    <h3 class="text-xl font-bold mb-4 text-red-600 flex items-center gap-2 text-pretty">
+                        Reto conceptual: el libro de la biblioteca
+                    </h3>
+                    <p class="text-sm text-slate-600 leading-relaxed italic">
+                        Los alumnos olvidan <strong>finalizar tarea</strong>. En su mente, cerrar la pestaña es suficiente para entregar el trabajo.
+                    </p>
+                    <div class="mt-4 p-4 bg-red-50 rounded-xl border border-red-100">
+                        <p class="text-xs font-bold text-red-800">Consejo docente:</p>
+                        <p class="text-xs text-red-700 mt-1">usa la metáfora de la biblioteca: "Aceptar tarea" es sacar el libro; "Finalizar" es devolverlo para que el siguiente pueda trabajar.</p>
+                    </div>
+                </div>
+                <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm">
+                    <h3 class="text-xl font-bold mb-4 text-orange-600 flex items-center gap-2">
+                        Reto práctico: el síndrome del clic derecho
+                    </h3>
+                    <p class="text-sm text-slate-600 leading-relaxed italic">
+                        Intentan usar el clic derecho para funciones de traducción y el navegador les devuelve opciones de sistema que no guardan relación.
+                    </p>
+                    <div class="mt-4 p-4 bg-orange-50 rounded-xl border border-orange-100">
+                        <p class="text-xs font-bold text-orange-800">Consejo docente:</p>
+                        <p class="text-xs text-orange-700 mt-1">dirígeles a la sección "Segmento" de la pestaña Inicio para las funciones básicas y, especialmente, al submenú "Otras acciones".</p>
+                    </div>
+                </div>
+                <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm">
+                    <h3 class="text-xl font-bold mb-4 text-blue-600 flex items-center gap-2">
+                        Reto visual: el ruido del listado
+                    </h3>
+                    <p class="text-sm text-slate-600 leading-relaxed italic">
+                        Se agobian al ver los proyectos de todos los compañeros mezclados en la pantalla de inicio del equipo.
+                    </p>
+                    <div class="mt-4 p-4 bg-blue-50 rounded-xl border border-blue-100">
+                        <p class="text-xs font-bold text-blue-800">Consejo docente:</p>
+                        <p class="text-xs text-blue-700 mt-1">muéstrales la caja de búsqueda en la parte superior donde aparece el texto gris "Buscar [número] proyectos" para filtrar por su nombre.</p>
+                    </div>
+                </div>
+                <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm">
+                    <h3 class="text-xl font-bold mb-4 text-purple-600 flex items-center gap-2">
+                        Reto técnico: elementos que no responden
+                    </h3>
+                    <p class="text-sm text-slate-600 leading-relaxed italic">
+                        Los alumnos reportan que varios elementos de la pestaña Inicio no funcionan correctamente en ocasiones, lo que genera dudas sobre el estado del sistema.
+                    </p>
+                    <div class="mt-4 p-4 bg-purple-50 rounded-xl border border-purple-100">
+                        <p class="text-xs font-bold text-purple-800">Consejo docente:</p>
+                        <p class="text-xs text-purple-700 mt-1">anticipa que estas incidencias visuales pueden ocurrir y enséñales a refrescar la sesión o verificar el estado de la conexión antes de alarmarse.</p>
+                    </div>
+                </div>
             </div>
+            
+            <div class="bg-slate-900 p-8 rounded-3xl text-center text-white mb-10 shadow-lg">
+                <h3 class="text-xl font-bold mb-2">Conclusión del análisis</h3>
+                <p class="text-blue-200 text-sm italic font-light">"El éxito no depende de que el software sea igual a la versión de escritorio, sino de que el alumno entienda que ahora trabaja en una infraestructura viva".</p>
+            </div>
+        </div>
+
+        <footer class="mt-12 pt-8 border-t border-slate-200 flex flex-col md:flex-row justify-between items-center text-slate-400 text-[10px] uppercase tracking-widest gap-4">
+            <span>Análisis Trados Cloud | Salamanca 2026</span>
+            <span>N=38 estudiantes</span>
         </footer>
     </div>
 
     <script>
         function switchTab(tabId) {
-            // Ocultar todos los contenidos de pestañas
             document.querySelectorAll('.tab-content').forEach(tab => {
                 tab.classList.remove('active');
             });
-            // Resetear estilos de todos los botones
             document.querySelectorAll('.tab-button').forEach(btn => {
                 btn.classList.remove('active', 'bg-white', 'shadow-md', 'text-blue-600');
                 btn.classList.add('text-slate-500');
             });
 
-            // Mostrar el contenido seleccionado
             document.getElementById(tabId).classList.add('active');
-            // Activar estilo del botón seleccionado
             const activeBtn = document.getElementById('btn-' + tabId);
             activeBtn.classList.add('active', 'bg-white', 'shadow-md', 'text-blue-600');
             activeBtn.classList.remove('text-slate-500');
-            
-            // Scroll suave hacia arriba del contenedor si es necesario
             window.scrollTo({ top: 0, behavior: 'smooth' });
         }
     </script>
